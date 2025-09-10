@@ -4,6 +4,16 @@
       "id": 1,
       "name": "Iphone 11 Promax",
       "price": 2000
+    },
+    {
+      "name": "Iphone X \t",
+      "price": "1500",
+      "id": 2
+    },
+    {
+      "name": "Iphone 16 Promax",
+      "price": "2500",
+      "id": 3
     }
   ]
 }
